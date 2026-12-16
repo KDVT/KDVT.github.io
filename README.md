@@ -1,4 +1,4 @@
-## [**Welcome to Games Hub**](https://ken.podu.dev/)
+## [**Welcome to Games Hub**](https://lab.podu.dev/)
 <!--
 **KenTopDeveloper/KenTopDeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
