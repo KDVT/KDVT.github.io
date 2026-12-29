@@ -1,0 +1,59 @@
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden; background-color: #000000;
+      font-family: 'Courier New', Courier, monospace;
+      
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: geometricPrecision;
+    }
+
+    canvas {
+      position: absolute; top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      display: block; z-index: 1;
+      transform: translate3d(0,0,0);
+      
+      image-rendering: -moz-crisp-edges;
+      image-rendering: -webkit-crisp-edges;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
+    .terminal-container {
+      position: absolute;
+      bottom: 15%; 
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .terminal-text {
+      color: #39ff14; 
+      font-size: 7vw; 
+      font-weight: normal; 
+      white-space: nowrap;
+      letter-spacing: 1px;
+      text-shadow: 
+        0 0 2px #39ff14,
+        0 0 8px #39ff14,
+        0 0 15px #39ff14,
+        0 0 30px #39ff14,
+        0 0 50px #39ff14;
+    }
+
+    @media (min-width: 1000px) {
+      .terminal-text { font-size: 64px; }
+    }
+
+    .cursor {
+      color: #39ff14;
+      animation: blink 1s infinite;
+      text-shadow: 0 0 5px #39ff14, 0 0 15px #39ff14;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
