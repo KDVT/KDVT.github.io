@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>KenDeveloper :: My Games Website</title> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"> <link rel="icon" href="favicon.ico" sizes="any"> <link rel="shortcut icon" href="favicon.ico"> <link rel="stylesheet" href="style.css">
+</head>
+<body> <div id="scroll-progress">
+</div> <canvas id="particles-canvas">
+</canvas> <div class="glass-wrapper"> <header> <div class="container nav-content"> <a href="#" class="logo">~/<span>KenDeveloper</span>
+</a> <div class="nav-right"> <nav class="nav-links"> <a href="#about" data-i18n="nav_about">About</a> <a href="#workflow" data-i18n="nav_workflow">Approach</a> <a href="#terminal" data-i18n="nav_terminal">Terminal</a> <a href="#games" data-i18n="nav_games">Games Hub</a> </nav> <div class="header-controls"> <div class="theme-dots" role="group" aria-label="Accent color"> <button type="button" class="theme-dot active" data-theme="blue" style="--dot-c:#58a6ff" title="Blue">
+</button> <button type="button" class="theme-dot" data-theme="purple" style="--dot-c:#bc8cff" title="Purple">
+</button> <button type="button" class="theme-dot" data-theme="green" style="--dot-c:#3fb950" title="Green">
+</button> <button type="button" class="theme-dot" data-theme="orange" style="--dot-c:#f0883e" title="Orange">
+</button> <button type="button" class="theme-dot" data-theme="pink" style="--dot-c:#f472b6" title="Pink">
+</button> <button type="button" class="theme-dot" data-theme="cyan" style="--dot-c:#22d3ee" title="Cyan">
+</button> </div> <button id="cmd-palette-btn" class="icon-btn kbd-btn" type="button" title="Command Palette (Ctrl+K)" aria-label="Command Palette">⌘K</button> <button id="lang-toggle" class="lang-btn" title="Switch Language">RU</button> </div> </div> </div> </header> <main class="container"> <section class="hero" id="about"> <h1>
+<span data-i18n="hero_hi">Hi, I'm</span> <span class="gradient-text">KenDeveloper</span>
+</h1> <div class="typing-container"> <span id="typed-text">
+</span>
+<span class="cursor">&nbsp;</span> </div> <p class="hero-desc" data-i18n="hero_orig"> Hello. This is my new website. There will be a lot of things here soon… In the meantime, you can play a variety of simple games and explore my code. </p> <p class="hero-subdesc" data-i18n="hero_extra"> Every project here is crafted from scratch with attention to performance, clean logic, and smooth browser animations. Feel free to test the games, explore the interactive terminal below, or reach out directly. </p> <p class="hero-subdesc" data-i18n="hero_more">New here? Start with the Games Hub, then open the terminal and type 'help'. You can even switch the live background between floating particles and falling matrix code right from the terminal, track your personal high scores right on the game cards, or change the site's accent theme on the fly.</p> <div class="hero-buttons">   <a href="#games" class="btn btn-secondary">
+<svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<line x1="6" y1="12" x2="10" y2="12"/>
+<line x1="8" y1="10" x2="8" y2="14"/>
+<line x1="15" y1="13" x2="15.01" y2="13"/>
+<line x1="18" y1="11" x2="18.01" y2="11"/>
+<rect x="2" y="6" width="20" height="12" rx="4"/>
+</svg>
+<span data-i18n="btn_games">Play My Games</span>
+</a> </div> <div class="stats"> <div class="stat">
+<b data-count="5">0</b>
+<span data-i18n="stat_games">browser games</span>
+</div> <div class="stat">
+<b data-count="0">0</b>
+<span data-i18n="stat_fw">frameworks</span>
+</div> <div class="stat">
+<b data-count="2">0</b>
+<span data-i18n="stat_lang">site languages</span>
+</div> </div> </section> <section id="workflow" class="reveal"> <h2 class="section-title" data-i18n="about_title">About Me & Approach</h2> <div class="about-grid"> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+<circle cx="12" cy="7" r="4"/>
+</svg>
+<span data-i18n="who_title">Who am I?</span>
+</h3> <p data-i18n="who_text">I am an enthusiastic developer passionate about web technologies, game mechanics, and clean architecture. I enjoy turning simple concepts into responsive browser experiences without bloated frameworks.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+</svg>
+<span data-i18n="how_title">How I build</span>
+</h3> <p data-i18n="how_text">Pure JavaScript, HTML5 Canvas, and modern CSS allow me to achieve instant loading times and crisp 60 FPS animations. Every line of code is written to be lightweight, modular, and easy to maintain.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+<path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+<path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+<path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+</svg>
+<span data-i18n="what_title">What's next?</span>
+</h3> <p data-i18n="what_text">This digital hub is constantly growing. Right now you can play classic arcade games and visualizers built from scratch, and soon I will release new web utilities, AI experiments, and interactive demos.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="12" cy="12" r="10"/>
+<circle cx="12" cy="12" r="6"/>
+<circle cx="12" cy="12" r="2"/>
+</svg>
+<span data-i18n="p_title">My principles</span>
+</h3> <p data-i18n="p_text">Simple beats clever. I prefer small, readable functions, honest naming and features that behave the same on every device. If something can be removed without losing value, I remove it.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M9 3h6"/>
+<path d="M10 9h4"/>
+<path d="M10 3v6L4 20a1 1 0 0 0 .85 1.5h14.3A1 1 0 0 0 20 20L14 9V3"/>
+</svg>
+<span data-i18n="e_title">Learning by building</span>
+</h3> <p data-i18n="e_text">Most of what I know came from building small projects and breaking them on purpose. Every game here taught me something new about timing, collision logic, rendering or user experience.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+<circle cx="9" cy="7" r="4"/>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+<path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+</svg>
+<span data-i18n="c_title">Open to collaboration</span>
+</h3> <p data-i18n="c_text">I like exchanging ideas with other developers and creators. If you have a concept for a game, a tool or a visual experiment, send me a message and let's see what we can build together.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<line x1="6" y1="12" x2="10" y2="12"/>
+<line x1="8" y1="10" x2="8" y2="14"/>
+<line x1="15" y1="13" x2="15.01" y2="13"/>
+<line x1="18" y1="11" x2="18.01" y2="11"/>
+<rect x="2" y="6" width="20" height="12" rx="4"/>
+</svg>
+<span data-i18n="gd_title">Game design & feel</span>
+</h3> <p data-i18n="gd_text">Even the simplest arcade game needs crisp controls, clear visual feedback, and fair pacing. I spend extra time tuning hitboxes, acceleration curves, and frame timing so every action feels immediate and rewarding.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="11" cy="11" r="8"/>
+<line x1="21" y1="21" x2="16.65" y2="16.65"/>
+</svg>
+<span data-i18n="os_title">Open source & transparency</span>
+</h3> <p data-i18n="os_text">All projects here are open for inspection . You can read the source code, see how the game loops or particle engines work under the hood, and borrow ideas for your own experiments.</p> </div> <div class="info-box tilt-card"> <h3 class="icon-heading">
+<svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+</svg>
+<span data-i18n="tl_title">Tools & workflow</span>
+</h3> <p data-i18n="tl_text">I rely on browser DevTools profiling, modular vanilla JS, and localStorage state persistence to keep pages fast and self-contained—no heavy build pipelines, trackers, or unnecessary dependencies.</p> </div> </div> </section> <section class="reveal"> <h2 class="section-title" data-i18n="stack_title">Tech Stack & Skills</h2> <div class="skills-grid"> <div class="skill-tag" data-i18n="sk_1">HTML5 / Canvas API</div> <div class="skill-tag" data-i18n="sk_2">CSS3 / Glassmorphism</div> <div class="skill-tag" data-i18n="sk_3">JavaScript (ES6+)</div> <div class="skill-tag" data-i18n="sk_4">Game Physics & Loops</div> <div class="skill-tag" data-i18n="sk_5">Git & Pages</div> <div class="skill-tag" data-i18n="sk_6">Python Scripting</div> </div> </section> <section id="roadmap" class="reveal"> <h2 class="section-title" data-i18n="road_title">Roadmap</h2> <p class="section-subtitle" data-i18n="road_desc">A quick look at where this project is now and where it is heading.</p> <div class="timeline"> <div class="tl-item">
+<span class="tl-dot now">
+</span>
+<h3 data-i18n="r1_t">Now: Games Hub</h3>
+<p data-i18n="r1_d">Playable classics built from scratch: Snake, Stack Tower, Tic Tac Toe, Minesweeper and a Matrix visualizer, all running right in your browser.</p>
+</div> <div class="tl-item">
+<span class="tl-dot">
+</span>
+<h3 data-i18n="r2_t">Next: Web utilities</h3>
+<p data-i18n="r2_d">Small, fast and useful tools that need no installation, built with the same lightweight approach as the games.</p>
+</div> <div class="tl-item">
+<span class="tl-dot">
+</span>
+<h3 data-i18n="r3_t">Later: AI experiments & demos</h3>
+<p data-i18n="r3_d">Interactive demos and experiments with AI, plus new mechanics and extra polish for the existing games.</p>
+</div> </div> </section> <section id="terminal" class="reveal"> <h2 class="section-title" data-i18n="term_title">Interactive Terminal</h2> <p class="section-subtitle" data-i18n="term_desc">Try running commands directly in the simulated shell below to inspect system info, projects, or developer jokes. Use the quick chips in the header, press ↑/↓ for command history, Tab for autocomplete, '/' to jump here, or try commands like 'theme purple', 'fps', and 'guess'.</p> <div class="terminal-window"> <div class="terminal-header"> <div class="term-dots"> <span class="dot red">
+</span> <span class="dot yellow">
+</span> <span class="dot green">
+</span> <span class="term-name">kendeveloper@.io:~</span> </div> <div class="term-quick-actions" id="term-quick-cmds" aria-label="Quick commands"> <button type="button" class="term-chip" data-cmd="help">help</button> <button type="button" class="term-chip" data-cmd="bg">bg</button> <button type="button" class="term-chip" data-cmd="fps">fps</button> <button type="button" class="term-chip" data-cmd="clear">clear</button> </div> </div> <div class="terminal-body" id="term-output"> <div class="term-line" data-i18n="term_welcome">Welcome to KenDeveloper interactive shell! Type 'help' to see available commands.</div> </div> <div class="terminal-input-line"> <span class="prompt">guest@kendeveloper:~$</span> <input type="text" id="term-input" placeholder="help" autocomplete="off"> </div> </div> </section> <section id="games" class="reveal"> <div class="games-topbar"> <div> <h2 class="section-title" data-i18n="games_title">Games Hub & Projects</h2> <p class="section-subtitle" data-i18n="games_intro">A collection of lightweight browser games and interactive visual demos built with vanilla web technologies. Click any card to launch.</p> </div> <div class="games-controls-wrap"> <div class="games-search-box"> <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="11" cy="11" r="8"/>
+<line x1="21" y1="21" x2="16.65" y2="16.65"/>
+</svg> <input type="text" id="games-search" placeholder="Search projects..." autocomplete="off"> </div> <div class="filter-bar" role="group" aria-label="Game filter"> <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">All</button> <button type="button" class="filter-btn" data-filter="game" data-i18n="flt_games">Games</button> <button type="button" class="filter-btn" data-filter="visual" data-i18n="flt_visual">Visuals</button> <button type="button" class="filter-btn" data-filter="fav" data-i18n="flt_fav">Favorites</button> <button type="button" class="filter-btn" data-filter="wip" data-i18n="flt_wip">WIP</button> <button type="button" class="filter-btn random-game-btn" id="random-game-btn" title="Launch a random game">
+<svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="3" y="3" width="18" height="18" rx="3"/>
+<circle cx="8.5" cy="8.5" r="1" fill="currentColor"/>
+<circle cx="15.5" cy="8.5" r="1" fill="currentColor"/>
+<circle cx="12" cy="12" r="1" fill="currentColor"/>
+<circle cx="8.5" cy="15.5" r="1" fill="currentColor"/>
+<circle cx="15.5" cy="15.5" r="1" fill="currentColor"/>
+</svg>
+<span data-i18n="flt_random">Random</span>
+</button> </div> </div> </div> <div class="projects-grid"> <div class="card tilt-card" data-category="game" data-game-key="snake"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M4 17h6a3 3 0 0 0 3-3v-4a3 3 0 0 1 3-3h4"/>
+<circle cx="19" cy="7" r="1.5" fill="currentColor"/>
+<path d="M21.5 7H23"/>
+<circle cx="5" cy="12" r="1.5"/>
+</svg>
+</span> <div class="card-header-right"> <button type="button" class="fav-btn" data-fav-key="snake" title="Bookmark project" aria-label="Bookmark project">
+<svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>
+</button> <span class="version-badge">v1.1</span> </div> </div> <h3 data-i18n="g_snake_t">Snake Game</h3> <p data-i18n="g_snake_d">Classic arcade snake game built for the web. Eat, grow longer, and avoid colliding with the walls or your own tail as speed increases.</p> </div> <div class="card-footer"> <a href="./snake/" class="card-link" data-i18n="play_btn">Play Game →</a> <span class="card-meta" data-best-for="snake">
+</span> </div> </div> <div class="card tilt-card" data-category="game" data-game-key="stack"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 2 7 12 12 22 7 12 2"/>
+<polyline points="2 17 12 22 22 17"/>
+<polyline points="2 12 12 17 22 12"/>
+</svg>
+</span> <div class="card-header-right"> <button type="button" class="fav-btn" data-fav-key="stack" title="Bookmark project" aria-label="Bookmark project">
+<svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>
+</button> <span class="version-badge">v1.0</span> </div> </div> <h3 data-i18n="g_stack_t">Stack Tower</h3> <p data-i18n="g_stack_d">Test your reaction speed and rhythm. Stack the moving blocks as high as possible with millimeter precision to build the tallest tower.</p> </div> <div class="card-footer"> <a href="./stack-tower/" class="card-link" data-i18n="play_btn">Play Game →</a> <span class="card-meta" data-best-for="stack">
+</span> </div> </div> <div class="card tilt-card" data-category="game" data-game-key="ttt"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<line x1="9" y1="3" x2="9" y2="21"/>
+<line x1="15" y1="3" x2="15" y2="21"/>
+<line x1="3" y1="9" x2="21" y2="9"/>
+<line x1="3" y1="15" x2="21" y2="15"/>
+</svg>
+</span> <div class="card-header-right"> <button type="button" class="fav-btn" data-fav-key="ttt" title="Bookmark project" aria-label="Bookmark project">
+<svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>
+</button> <span class="version-badge">v1.0</span> </div> </div> <h3 data-i18n="g_ttt_t">Tic Tac Toe</h3> <p data-i18n="g_ttt_d">The timeless strategy game of X's and O's. Challenge a friend locally on one screen or test your tactical thinking on a clean, responsive grid.</p> </div> <div class="card-footer"> <a href="./tic-tac-toe/" class="card-link" data-i18n="play_btn">Play Game →</a> <span class="card-meta" data-best-for="ttt">
+</span> </div> </div> <div class="card tilt-card" data-category="game" data-game-key="mine"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="11" cy="13" r="8"/>
+<path d="m19.5 4.5-2.8 2.8"/>
+<path d="M16 3h5v5"/>
+</svg>
+</span> <div class="card-header-right"> <button type="button" class="fav-btn" data-fav-key="mine" title="Bookmark project" aria-label="Bookmark project">
+<svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>
+</button> <span class="version-badge">v1.0</span> </div> </div> <h3 data-i18n="g_mine_t">Minesweeper</h3> <p data-i18n="g_mine_d">Classic logic puzzle. Analyze numerical clues, place flags carefully, and clear the entire board without detonating hidden mines.</p> </div> <div class="card-footer"> <a href="./minesweeper/" class="card-link" data-i18n="play_btn">Play Game →</a> <span class="card-meta" data-best-for="mine">
+</span> </div> </div> <div class="card tilt-card" data-category="visual" data-game-key="matrix"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polyline points="4 17 10 11 4 5"/>
+<line x1="12" y1="19" x2="20" y2="19"/>
+</svg>
+</span> <div class="card-header-right"> <button type="button" class="fav-btn" data-fav-key="matrix" title="Bookmark project" aria-label="Bookmark project">
+<svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>
+</button> <span class="version-badge">v1.0</span> </div> </div> <h3 data-i18n="g_matrix_t">Matrix</h3> <p data-i18n="g_matrix_d">Hypnotic digital rain simulation inspired by classic cyberpunk aesthetics. Customize falling code streams directly in your browser.</p> </div> <div class="card-footer"> <a href="./matrix/" class="card-link" data-i18n="launch_btn">Launch →</a> <span class="card-meta" data-best-for="matrix">
+</span> </div> </div> <div class="card coming-soon" data-category="wip"> <div> <div class="card-header"> <span class="card-icon">
+<svg class="ui-icon card-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="3" y="6" width="18" height="6" rx="1"/>
+<path d="M7 12v8"/>
+<path d="M17 12v8"/>
+<path d="m8 6 4 6"/>
+<path d="m14 6 4 6"/>
+</svg>
+</span> <span class="version-badge" data-i18n="badge_wip">WIP</span> </div> <h3 data-i18n="g_soon_t">New Project</h3> <p data-i18n="g_soon_d">Something cool is currently in development. Stay tuned for future updates, new mechanics, and upcoming releases!</p> </div> <span class="card-link muted" data-i18n="soon_btn">Coming soon, stay tuned…</span> </div> </div> </section>  </main> <footer> <div class="container footer-content"> <div class="community-bar" aria-label="Visitor counter and reactions"> <div class="visitor-counter" title="Total visits"> <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+<circle cx="12" cy="12" r="3"/>
+</svg> <span data-i18n="visits_label">Visits:</span> <strong id="visit-count">...</strong> </div> <div class="reactions-group" id="reactions-group" role="group" aria-label="Page reactions"> <button type="button" class="reaction-btn" data-reaction="fire" title="Fire"> <svg class="r-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+</svg> <span class="r-count" data-r-count="fire">0</span> </button> <button type="button" class="reaction-btn" data-reaction="rocket" title="Rocket"> <svg class="r-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+<path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+<path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+<path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+</svg> <span class="r-count" data-r-count="rocket">0</span> </button> <button type="button" class="reaction-btn" data-reaction="heart" title="Heart"> <svg class="r-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+</svg> <span class="r-count" data-r-count="heart">0</span> </button> <button type="button" class="reaction-btn" data-reaction="like" title="Like"> <svg class="r-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M7 10v12"/>
+<path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>
+</svg> <span class="r-count" data-r-count="like">0</span> </button> <button type="button" class="reaction-btn" data-reaction="gem" title="Gem"> <svg class="r-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 3h12l4 6-10 13L2 9Z"/>
+<path d="M11 3 8 9l4 13 4-13-3-6"/>
+<path d="M2 9h20"/>
+</svg> <span class="r-count" data-r-count="gem">0</span> </button> </div> </div> <div class="domain-badge-wrap"> <a href="https://dns.wwxx.uk/badge/ken.wwxx.uk" target="_blank" rel="noopener noreferrer" class="domain-badge-link"> <img src="https://dns.wwxx.uk/badge/ken.wwxx.uk.svg" alt="WENTIAN 安全徽章" loading="lazy" onerror="this.closest('.domain-badge-wrap').style.display='none'"> </a> </div> <div class="footer-links">   </div> <p class="copyright" data-i18n="copyright">© 2026 KenDeveloper. All rights reserved.</p> </div> </footer> </div> <div id="cmd-modal" class="cmd-modal" aria-hidden="true"> <div class="cmd-backdrop" id="cmd-backdrop">
+</div> <div class="cmd-box" role="dialog" aria-modal="true" aria-label="Command Palette"> <div class="cmd-input-wrap"> <span class="cmd-icon">⌘</span> <input type="text" id="cmd-search" placeholder="Type a command or search..." autocomplete="off"> <kbd class="cmd-esc">ESC</kbd> </div> <div class="cmd-list" id="cmd-list">
+</div> </div> </div> <div id="toast-container" class="toast-container" aria-live="polite">
+</div> <div id="devtools-guard" class="devtools-guard" aria-hidden="true"> <div class="devtools-card"> <div class="devtools-badge">DEVTOOLS DETECTED</div> <div class="devtools-icon" aria-hidden="true"> <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="4 17 10 11 4 5"/>
+<line x1="12" y1="19" x2="20" y2="19"/>
+</svg> </div> <h2 id="devtools-title">DevTools is open</h2> <p id="devtools-desc">Close developer tools to continue viewing the website and projects.</p> <div class="devtools-meta">~/KenDeveloper · Ken.wwxx.uk</div> </div> </div> <script src="script.js">
+</script>
+</body>
+</html>
